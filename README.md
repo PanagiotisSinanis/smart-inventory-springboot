@@ -86,8 +86,15 @@
 
 ---
 
-## 🚀 Εκκίνηση Εφαρμογής
+2️⃣ Build το project
+mvn clean install
+3️⃣ Εκκίνηση εφαρμογής
+mvn spring-boot:run
+📊 Πρόσβαση στη Βάση Δεδομένων
 
-### 1️⃣ Clone το repository
-```bash
-git clone https://github.com/PanagiotisSinanis/smart-inventory-springboot.git
+Μπορείτε να δείτε τα δεδομένα σε πραγματικό χρόνο:
+
+🌐 URL: http://localhost:8080/h2-console
+🧾 JDBC URL: jdbc:h2:mem:inventorydb
+👤 Username: sa
+🔒 Password: (κενό)
