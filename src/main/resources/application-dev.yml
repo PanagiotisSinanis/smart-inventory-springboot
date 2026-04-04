@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:inventorydb # In-memory βάση (χάνεται όταν κλείνει η εφαρμογή)
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true # Viewing Database Data via Browser
+  jpa:
+    show-sql: true # Εμφάνιση των SQL ερωτημάτων στην κονσόλα για debugging
+    hibernate:
+      ddl-auto: update # Το Hibernate θα φτιάχνει/ενημερώνει τους πίνακες αυτόματα

@@ -1,0 +1,19 @@
+# 1. Δικές μας παραμέτρους (Custom Properties)
+app:
+  name: "Smart Inventory"
+  version: "1.0.0"
+  # Χρήση SpEL (Spring Expression Language)
+  description: "#{ '${app.name}' + ' v' + '${app.version}' }"
+  welcome-message: "Καλώς ήρθατε στο ${app.name}!"
+
+# 2. Ρυθμίσεις του Spring Framework
+spring:
+  profiles:
+    active: dev # Specifying which Properties File to Use (Default: dev)
+
+# 3. Ρυθμίσεις για Monitoring (Actuator)
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,metrics"
