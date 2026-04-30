@@ -1,10 +1,10 @@
 package com.example.inventory.repository;
 
 import com.example.inventory.model.Product;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.stereotype.Repository;
 
-@Repository // Λέει στο Spring ότι αυτό διαχειρίζεται τα δεδομένα
-public interface ProductRepository extends JpaRepository<Product, Long> {
-    // Κληρονομεί έτοιμες μεθόδους όπως save(), findById(), delete() κτλ.
+@Repository
+public interface ProductRepository extends MongoRepository<Product, String> {
+    // Το "String" εδώ είναι ο τύπος του ID που βάλαμε στο Entity
 }
